@@ -30,11 +30,21 @@ OptimoveReactNativeInitializer.initializeOptimove(
 
 ### iOS
 
-In your ```ios/AppDelegate.m application:didFinishLaunchingWithOptions``` method:
+
+In your ```ios/AppDelegate application:didFinishLaunchingWithOptions``` method:
+
+For Objective C:
 
 ```objc
 #import <OptimoveReactNative/OptimovReactNative-Bridging.h>
 ...
   [OptimoveInitializer initializeObjc:@"<YOUR OPTIMOVE CREDENTIALS>" optimobileCredentials:@"<YOUR OPTIMOBILE CREDENTIALS>" inAppConsentStrategy:@"auto-enroll|in-app-disabled|explicit-by-user" enableDeferredDeepLinking:BOOL];
+```
 
+For Swift:
+
+```swift
+import OptimoveReactNative
+...
+OptimoveInitializer.initializeSwift("<YOUR OPTIMOVE CREDENTIALS>", optimobileCredentials: "<YOUR OPTIMOBILE CREDENTIALS>", inAppConsentStrategy: InAppConsentStrategy, enableDeferredDeepLinking: Bool)
 ```
