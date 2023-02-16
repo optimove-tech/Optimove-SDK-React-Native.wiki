@@ -3,7 +3,7 @@
 Optimove React Native module
 
 ```sh
-npm install optimove-react-native
+npm install @optimove-inc/react-native
 pod install --project-directory=ios
 ```
 
