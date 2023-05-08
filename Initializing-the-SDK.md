@@ -24,7 +24,10 @@ OptimoveReactNativeInitializer.initializeOptimove(
     OptimoveReactNativeConfig.newInstance()
                                 .optimoveCredentials("<YOUR OPTIMOVE CREDENTIALS>")
                                 .optimobileCredentials("<YOUR OPTIMOBILE CREDENTIALS>")
-                                .deeplinkEnabled(boolean).enableInAppWithConsentStrategy(OptimoveConfig.InAppConsentStrategy).build(), getApplicationContext());
+                                .deeplinkEnabled(boolean)
+                                .enableInAppWithConsentStrategy(OptimoveConfig.InAppConsentStrategy)
+                                //Optionally change the notification small icon - .setPushSmallIconId(getApplicationInfo().icon)
+                                .build(), getApplicationContext());
 ```
 
 
