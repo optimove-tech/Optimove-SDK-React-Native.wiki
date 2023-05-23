@@ -33,11 +33,11 @@ If you have multiple App projects (for example, one for production and one for s
 
 > Please note it is the Google Service Account private key JSON file that needs to be uploaded to your mobile UI, not the Google Services JSON file you include in your app project.
 
-### Configure Push in your Mobile Marketing UI
+## Configure Mobile Push Channel
 
-Access your Mobile Marketing UI and select your app, then select Messaging, Configuration.
+Access your Optimove dashboard and select 'Settings' then under the 'OptiMobile' section, select 'Mobile Push Config' 
 
-On the "Mobile Push" tab, click the cog icon in the row for Android and in the popup when prompted enter the credentials for FCM.
+Click the cog icon in the row for Android and in the popup when prompted enter the credentials for FCM.
 
 ### Integrate SDK components with your Android project
 
@@ -98,7 +98,7 @@ On the final screen take note of your KeyID and download the key. Note that you 
 
 Downloading the key will save a `.p8` file with the access credentials.
 
-You now have all the details to configure your Mobile Messaging UI. Select your app, expand 'Messaging' in the left menu, select 'Configuration' and click the cog next to the Apple icon. Select APNs P8 and select your file, enter your other details and click 'Configure'.
+You now have all the details to configure your Mobile push channel. Access your Optimove dashboard and select 'Settings' then under the 'OptiMobile' section, select 'Mobile Push Config' and click the cog next to the Apple icon. Select APNs P8 and select your file, enter your other details and click 'Configure'.
 
 ### Configure your app capabilities and entitlements
 
