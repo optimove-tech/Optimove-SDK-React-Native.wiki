@@ -20,19 +20,24 @@ You will be able to retreive the following credentials from your Mobile Marketin
 Add the initialization code to your Application extending class ```onCreate``` method (Usually located in ```android/app/src/main/java/.../MainApplication.java```):
 
 ```Java
+import com.optimove.android.OptimoveConfig;
+import com.optimove.reactnative.OptimoveReactNativeConfig;
+import com.optimove.reactnative.OptimoveReactNativeInitializer;
+//
+//
 OptimoveReactNativeInitializer.initializeOptimove(
     OptimoveReactNativeConfig.newInstance()
                                 .optimoveCredentials("<YOUR OPTIMOVE CREDENTIALS>")
                                 .optimobileCredentials("<YOUR OPTIMOBILE CREDENTIALS>")
                                 .deeplinkEnabled(boolean)
+                                // OptimoveConfig.InAppConsentStrategy.EXPLICIT_BY_USER | OptimoveConfig.InAppConsentStrategy.AUTO_ENROLL
                                 .enableInAppWithConsentStrategy(OptimoveConfig.InAppConsentStrategy)
-                                //Optionally change the notification small icon - .setPushSmallIconId(getApplicationInfo().icon)
+                                // Optionally change the notification small icon - .setPushSmallIconId(getApplicationInfo().icon)
                                 .build(), getApplicationContext());
 ```
 
 
 ### iOS
-
 
 In your ```ios/AppDelegate application:didFinishLaunchingWithOptions``` method:
 
