@@ -12,6 +12,18 @@ To use Deferred Deep Links with your Android app, toggle the switch next to Andr
 
 ## ************** Android **************
 
+Make sure that the initialization builder method ```deeplinkEnabled``` is called with ```true```:
+
+```Java
+OptimoveReactNativeInitializer.initializeOptimove(
+    OptimoveReactNativeConfig.newInstance()
+                                .optimoveCredentials("<YOUR OPTIMOVE CREDENTIALS>")
+                                .optimobileCredentials("<YOUR OPTIMOBILE CREDENTIALS>")
+                                .deeplinkEnabled(true)
+                                //...
+                                .build(), getApplicationContext());
+```
+
 Add an intent filter to your main activity:
 
 ```xml
@@ -58,7 +70,14 @@ public void onWindowFocusChanged(boolean hasFocus) {
 
 ## ************** iOS **************
 
-First, you need to associate a domain with your app. Note that the subdomain you specify here should match the one you specified on the deep link configuration page in the Mobile Marketing UI.
+Make sure that the initialization ```enableDeferredDeepLinking``` param is ```true```:
+
+```swift
+//
+OptimoveInitializer.initialize("<YOUR OPTIMOVE CREDENTIALS>", optimobileCredentials: "<YOUR OPTIMOBILE CREDENTIALS>", inAppConsentStrategy: "auto-enroll|in-app-disabled|explicit-by-user", enableDeferredDeepLinking: true)
+```
+
+Associate a domain with your app. Note that the subdomain you specify here should match the one you specified on the deep link configuration page in the Mobile Marketing UI.
 
 Add the `Associated Domains` capability to your main app target. Set 'domains' to `applinks:{yourSubdomain}.lnk.click`
 
