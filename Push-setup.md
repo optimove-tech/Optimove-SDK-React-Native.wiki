@@ -133,12 +133,10 @@ If using CocoaPods, add the following to your Podfile and run `pod install`.
 platform :ios, '10.0'
 
 target 'My Application' do # Your app target
-  use_frameworks!
-  pod 'OptimoveSDK', '~> 5.0' # We've added this dependency in a previous step
+  ... # React Native configuration
 end
 
 target 'My Notification Extension' do # Your new extension target
-  use_frameworks!
   pod 'OptimoveNotificationServiceExtension', '~> 5.0'
 end
 ```
