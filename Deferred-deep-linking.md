@@ -56,7 +56,7 @@ public void onWindowFocusChanged(boolean hasFocus) {
 }
 
 @Override
-protected void onNewIntent(Intent intent) {
+public void onNewIntent(Intent intent) {
     super.onNewIntent(intent);
     Optimove.getInstance().seeIntent(intent);
 }
